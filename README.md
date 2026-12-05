@@ -1,5 +1,7 @@
 # shelf-life-estimator
 
+[![ci](https://github.com/andrew-myers-collab/shelf-life-estimator/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/shelf-life-estimator/actions/workflows/ci.yml)
+
 A stability study gives a few test results per batch over time. The shelf life must come from a
 statistical bound, not from the last time point that met the specification. This tool fits a
 linear regression in time for each attribute, tests whether the batches can be pooled (analysis of
